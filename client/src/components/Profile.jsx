@@ -46,16 +46,17 @@ const {updateProfile}= useAuthStore();
   return (
    
     
-<div className="min-h-screen bg-gray-50 flex items-center justify-center px-4">
-  <div className="w-full max-w-xl bg-white border border-gray-200 rounded-2xl shadow-lg p-8">
+
+<div className="min-h-screen bg-neutral-50 flex items-center justify-center px-4">
+  <div className="w-full max-w-xl bg-white border border-neutral-200 rounded-2xl shadow-md p-8">
 
     {/* Header */}
     <div className="mb-6">
-      <h1 className="text-2xl font-semibold text-gray-900">
+      <h1 className="text-2xl font-semibold text-neutral-900">
         Profile Settings
       </h1>
-      <p className="text-sm text-gray-500 mt-1">
-        Update your personal information
+      <p className="text-sm text-neutral-500 mt-1">
+        Manage your account information
       </p>
     </div>
 
@@ -64,7 +65,7 @@ const {updateProfile}= useAuthStore();
 
       {/* Full Name */}
       <div>
-        <label className="text-sm font-medium text-gray-700">
+        <label className="text-sm font-medium text-neutral-700">
           Full Name
         </label>
         <input
@@ -73,14 +74,14 @@ const {updateProfile}= useAuthStore();
           onChange={(e) =>
             setForm({ ...form, fullName: e.target.value })
           }
-          className="mt-1 w-full px-4 py-2.5 border border-gray-300 rounded-lg
-                     focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+          className="mt-1 w-full px-4 py-2.5 border border-neutral-300 rounded-lg
+                     focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:border-transparent"
         />
       </div>
 
       {/* Email */}
       <div>
-        <label className="text-sm font-medium text-gray-700">
+        <label className="text-sm font-medium text-neutral-700">
           Email
         </label>
         <input
@@ -89,8 +90,8 @@ const {updateProfile}= useAuthStore();
           onChange={(e) =>
             setForm({ ...form, email: e.target.value })
           }
-          className="mt-1 w-full px-4 py-2.5 border border-gray-300 rounded-lg
-                     focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+          className="mt-1 w-full px-4 py-2.5 border border-neutral-300 rounded-lg
+                     focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:border-transparent"
         />
       </div>
 
@@ -98,18 +99,18 @@ const {updateProfile}= useAuthStore();
       <button
         type="button"
         onClick={() => setShowPassword(!showPassword)}
-        className="text-sm font-medium text-blue-600 hover:underline"
+        className="text-sm font-medium text-neutral-900 hover:underline w-fit"
       >
-        Change Password
+        Change password
       </button>
 
       {/* Password Section */}
       {showPassword && (
-        <div className="space-y-4 pt-4 border-t border-gray-200">
+        <div className="space-y-4 pt-4 border-t border-neutral-200">
 
           <div>
-            <label className="text-sm font-medium text-gray-700">
-              Current Password
+            <label className="text-sm font-medium text-neutral-700">
+              Current password
             </label>
             <input
               type="password"
@@ -117,14 +118,14 @@ const {updateProfile}= useAuthStore();
               onChange={(e) =>
                 setForm({ ...form, oldPassword: e.target.value })
               }
-              className="mt-1 w-full px-4 py-2.5 border border-gray-300 rounded-lg
-                         focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              className="mt-1 w-full px-4 py-2.5 border border-neutral-300 rounded-lg
+                         focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:border-transparent"
             />
           </div>
 
           <div>
-            <label className="text-sm font-medium text-gray-700">
-              New Password
+            <label className="text-sm font-medium text-neutral-700">
+              New password
             </label>
             <input
               type="password"
@@ -132,14 +133,14 @@ const {updateProfile}= useAuthStore();
               onChange={(e) =>
                 setForm({ ...form, newPassword: e.target.value })
               }
-              className="mt-1 w-full px-4 py-2.5 border border-gray-300 rounded-lg
-                         focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              className="mt-1 w-full px-4 py-2.5 border border-neutral-300 rounded-lg
+                         focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:border-transparent"
             />
           </div>
 
           <div>
-            <label className="text-sm font-medium text-gray-700">
-              Confirm New Password
+            <label className="text-sm font-medium text-neutral-700">
+              Confirm new password
             </label>
             <input
               type="password"
@@ -147,8 +148,8 @@ const {updateProfile}= useAuthStore();
               onChange={(e) =>
                 setForm({ ...form, confirmPassword: e.target.value })
               }
-              className="mt-1 w-full px-4 py-2.5 border border-gray-300 rounded-lg
-                         focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              className="mt-1 w-full px-4 py-2.5 border border-neutral-300 rounded-lg
+                         focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:border-transparent"
             />
           </div>
         </div>
@@ -159,15 +160,16 @@ const {updateProfile}= useAuthStore();
         <button
           type="submit"
           className="px-6 py-2.5 rounded-lg font-medium text-white
-                     bg-blue-600 hover:bg-blue-700 transition"
+                     bg-neutral-900 hover:bg-neutral-800 transition"
         >
-          Save Changes
+          Save changes
         </button>
       </div>
 
     </form>
   </div>
 </div>
+
 
 
 
